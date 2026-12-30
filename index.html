@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhiCut</title>
+<meta name="claude:search" content="A product website for PhiCut, an iPhone and iPad feeds-and-speeds calculator for CNC routers and mills. The home page explains how it solves each cut from cutting force, tool bend, tool stress and spindle power, compares it with typical calculators, lists its features with small line icons, walks through three steps, shows space for screenshots and has a coming-soon App Store button. It looks like a polished app landing page with a slate hero on a faint engineering-drawing grid, a phone showing a sample results screen, and white and soft grey sections.">
+<meta name="description" content="PhiCut is an iPhone and iPad feeds-and-speeds app that solves each cut from cutting force, tool bend, tool stress and your spindle's power.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650&family=Manrope:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="PhiCut home"><span class="icon" aria-hidden="true"></span>PhiCut</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#why">Why PhiCut</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <svg class="drawing" viewBox="0 0 520 420" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.5">
+      <path d="M120 40h200l-14 70H134z"/><path d="M140 110h160v26H140z"/><path d="M160 136h120l-10 22h-100z"/>
+      <path d="M200 158h40v90h-40z"/><path d="M198 248h44v120l-22 18-22-18z"/>
+      <path d="M198 262l44 18M198 292l44 18M198 322l44 18M198 352l36 14"/>
+      <path d="M90 158h96M90 386h96M104 162v220"/><path d="M99 170l5-10 5 10M99 374l5 10 5-10"/>
+      <path d="M198 404h44M198 396v16M242 396v16"/>
+      <circle cx="400" cy="300" r="58" stroke-dasharray="4 6"/><path d="M262 300h80"/>
+      <path d="M360 300h80M400 260v80"/>
+    </svg>
+    <div class="wrap">
+      <div>
+        <span class="tag">For CNC routers and mills</span>
+        <h1>Feeds and speeds solved from the physics of your cut</h1>
+        <p class="lede">PhiCut models cutting force, tool bend, tool stress and spindle power on your machine, then finds the deepest cut that stays inside every limit.</p>
+        <div class="store" role="img" aria-label="Coming soon on the App Store">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.7zM14.1 5.6c.6-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.1-.5 2.8-1.3z"/></svg>
+          <span><small>Coming soon on the</small>App Store</span>
+        </div>
+        <div class="facts">
+          <div><b>4 limits</b>force, bend, stress, power</div>
+          <div><b>5</b>tool shapes</div>
+          <div><b>Wood to steel</b>9 starter materials</div>
+        </div>
+      </div>
+
+      <div class="device">
+        <div class="phone">
+          <div class="app">
+            <div class="top"><span class="icon" aria-hidden="true"></span>PhiCut</div>
+            <div class="box">
+              <div class="lab">Tool</div>
+              <div class="val">1/4 in flat end mill, 3 flutes</div>
+              <div class="lab" style="margin-top:8px">Material</div>
+              <div class="val">Aluminum 6061</div>
+            </div>
+            <div class="box">
+              <div class="row"><span class="lab">Spindle</span><span class="big">15,280 rpm</span></div>
+              <div class="row"><span class="lab">Feed</span><span class="big">92 in/min</span></div>
+              <div class="row"><span class="lab">Depth of cut</span><span class="val">0.250 in</span></div>
+            </div>
+            <div class="box">
+              <div class="gauge"><span>Power</span><div class="meter"><i style="width:62%"></i></div><b>62%</b></div>
+              <div class="gauge"><span>Deflection</span><div class="meter"><i style="width:41%"></i></div><b>41%</b></div>
+              <div class="gauge"><span>Tool stress</span><div class="meter"><i style="width:28%"></i></div><b>28%</b></div>
+            </div>
+          </div>
+        </div>
+        <p class="note">Sample screen</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="why">
+    <div class="wrap">
+      <span class="tag">Why PhiCut</span>
+      <h2>It solves the cut instead of looking it up</h2>
+      <p class="intro">Most calculators start from a chart of chip loads and scale it. PhiCut starts from the forces on your tool and the machine you run it on.</p>
+      <div class="vs" role="table" aria-label="Typical calculator compared with PhiCut">
+        <div class="r h" role="row"><div role="columnheader">Typical calculator</div><div role="columnheader">PhiCut</div></div>
+        <div class="r" role="row"><div role="cell">Looks up a chip load from a chart</div><div role="cell">Searches for the deepest cut that passes every limit</div></div>
+        <div class="r" role="row"><div role="cell">Treats every machine the same</div><div role="cell">Uses your spindle's power curve and your machine's stiffness</div></div>
+        <div class="r" role="row"><div role="cell">One aggressiveness slider</div><div role="cell">A separate margin for power, bend and tool stress</div></div>
+        <div class="r" role="row"><div role="cell">Fixed numbers you can't check</div><div role="cell">Calibrate cutting force from a reading on your own spindle</div></div>
+        <div class="r" role="row"><div role="cell">Tied to one tool brand or an account</div><div role="cell">Any tool, with no account needed</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <span class="tag">Features</span>
+      <h2>Everything the cut depends on</h2>
+      <p class="intro">Set up your machine, spindle and tools once. PhiCut works out the rest for every cut.</p>
+      <div class="grid">
+        <div class="card">
+          <svg viewBox="0 0 40 40" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 4h8v18l-4 6-4-6z"/><path d="M17 10l8 4M17 16l8 4"/><path d="M36 20H29M31 17l-3 3 3 3"/><path d="M8 34c4-3 8-3 13-6" stroke-dasharray="2 3"/></svg>
+          <h3>Force, bend and stress</h3><p>Cutting force from the Kienzle model with chip thinning, tool bend from tool and machine stiffness, and bending and twisting stress against carbide or HSS strength.</p>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 40 40" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 32c6-14 12-20 18-20s9 5 12 9"/><path d="M5 34h30M5 6v28"/></svg>
+          <h3>Your spindle's real power</h3><p>Enter a power or torque curve, efficiency and runout, and PhiCut checks power at the exact RPM it picks.</p>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 40 40" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="20" cy="22" r="13"/><path d="M20 22l6-7"/><path d="M12 12l2 2M28 12l-2 2M8 22h3M29 22h3"/></svg>
+          <h3>Calibrated to your machine</h3><p>Enter a spindle power, load or current reading from a real cut, and PhiCut tunes the material's cutting force for that machine.</p>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 40 40" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 11h28M6 20h28M6 29h28"/><circle cx="14" cy="11" r="3" fill="var(--bg)"/><circle cx="26" cy="20" r="3" fill="var(--bg)"/><circle cx="18" cy="29" r="3" fill="var(--bg)"/></svg>
+          <h3>Margins you control</h3><p>Power, deflection and tool stress each have their own gauge and margin. Pick a bend budget from 2% to 0.2% of diameter, or set your own.</p>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 40 40" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6v20h6V6M18 6v18a3 3 0 0 0 6 0V6M28 6v16l3 6 3-6V6"/></svg>
+          <h3>Tools by their real shape</h3><p>Flat, bull nose, ball, V-bit and tapered ball, with groove and chamfer modes for V-bits. Twelve starter tools, and a drawing of every tool you build.</p>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 40 40" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 14h20l-5-5M32 26H12l5 5"/></svg>
+          <h3>Works with your CAM</h3><p>Import tools from Fusion 360, FreeCAD and CAMotics. Export to Fusion 360 with feeds and speeds, and back up every library in one file.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft steps" id="how">
+    <div class="wrap">
+      <span class="tag">How it works</span>
+      <h2>Three steps to the cut</h2>
+      <ol>
+        <li><h3>Set up your machine</h3><p>Choose a machine and spindle, or enter your own stiffness, feed limit and power curve.</p></li>
+        <li><h3>Pick tool and material</h3><p>Start from pine, oak, plywood, MDF, acrylic, acetal, HDPE, 6061 or 1018 steel, or add your own.</p></li>
+        <li><h3>Read the cut</h3><p>RPM, feed, depth, width, plunge feed, power and removal rate, with gauges showing how close each limit is.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="screens">
+    <div class="wrap">
+      <span class="tag">On iPhone</span>
+      <h2>Made for the shop floor</h2>
+      <div class="strip" tabindex="0" aria-label="App screenshots">
+        <div class="phone"><div><b>Tool setup</b>Screenshot</div></div>
+        <div class="phone"><div><b>Material</b>Screenshot</div></div>
+        <div class="phone"><div><b>Cut results</b>Screenshot</div></div>
+        <div class="phone"><div><b>Tool limits</b>Screenshot</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <h2>PhiCut is coming to iPhone and iPad</h2>
+      <p>Built by a mechanical engineer who machines, for people who want to know why a cut works.</p>
+      <div class="store" role="img" aria-label="Coming soon on the App Store">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.7zM14.1 5.6c.6-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.1-.5 2.8-1.3z"/></svg>
+        <span><small>Coming soon on the</small>App Store</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a></div>
+    <p>PhiCut's results are estimates. Check every cut against your own machine, tooling and setup.</p>
+  </div>
+</footer>
+
+</body>
+</html>

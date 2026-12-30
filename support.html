@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhiCut support</title>
+<meta name="claude:search" content="The support page for PhiCut, an iPhone feeds-and-speeds app for CNC machinists. It gives a contact email and answers common questions about results, calibration, importing tools and devices. A calm page in white and soft grey with a contact panel and expandable questions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650&family=Manrope:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="PhiCut home"><span class="icon" aria-hidden="true"></span>PhiCut</a>
+    <nav>
+      <a href="index.html#features">Features</a>
+      <a href="support.html" aria-current="page">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="doc">
+    <h1>Support</h1>
+    <p>Questions, a bug, or a cut that looks wrong? Send a message with your machine, tool, material and the numbers PhiCut gave you.</p>
+
+    <div class="contact">
+      <h2>Email</h2>
+      <p><span class="ph">support email</span></p>
+      <p>Replies usually come within <span class="ph">two working days</span>.</p>
+    </div>
+
+    <h2>Common questions</h2>
+    <details>
+      <summary>What does PhiCut calculate?</summary>
+      <p>RPM, feed, depth and width of cut, plunge feed, power, material removal rate and a tool life estimate. It checks each cut against cutting force, tool bend, tool stress and your spindle's power.</p>
+    </details>
+    <details>
+      <summary>Why does PhiCut show no cut?</summary>
+      <p>No depth of cut passed every limit for that tool, material and machine. Try a smaller width of cut, a shorter stickout, a stiffer tool, or a wider margin on the gauge that is holding it back.</p>
+    </details>
+    <details>
+      <summary>Why is one of my inputs tinted?</summary>
+      <p>A tinted box is missing a value PhiCut needs. A load shown in red is past its limit.</p>
+    </details>
+    <details>
+      <summary>How do I calibrate PhiCut to my machine?</summary>
+      <p>Run a cut, note the spindle power, load or current reading, and enter it for that material. PhiCut tunes the material's cutting force for that machine.</p>
+    </details>
+    <details>
+      <summary>Can I bring in my tools from CAM?</summary>
+      <p>Yes. PhiCut imports tools from Fusion 360, FreeCAD and CAMotics, and exports to Fusion 360 with feeds and speeds. You can also back up every library in one file.</p>
+    </details>
+    <details>
+      <summary>Are the results ready to run as they are?</summary>
+      <p>They are estimates. Workholding, tool condition and your machine's real setup all change the cut, so start conservatively and adjust.</p>
+    </details>
+    <details>
+      <summary>Do I need an account or internet connection?</summary>
+      <p>No. PhiCut has no account and works without a connection. See the <a href="privacy.html">privacy policy</a>.</p>
+    </details>
+    <details>
+      <summary>Which devices does PhiCut run on?</summary>
+      <p>iPhone and iPad running iOS 16.0 or later.</p>
+    </details>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a></div>
+    <p>PhiCut gives starting values. Check every cut against your own machine, tooling and setup.</p>
+  </div>
+</footer>
+
+</body>
+</html>
